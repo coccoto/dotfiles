@@ -1,0 +1,10 @@
+# package target_os
+git-delta all
+mise all
+tmux all
+laishulu/homebrew/macism macos
+wezterm macos
+git wsl
+jq wsl
+libatomic wsl
+wl-clipboard wsl

@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if command -v zenhan.exe > /dev/null 2>&1; then
+    zenhan.exe 0 > /dev/null
+elif command -v macism > /dev/null 2>&1; then
+    macism com.apple.keylayout.ABC
+fi

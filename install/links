@@ -1,0 +1,6 @@
+# source_pattern target_dir target_os
+bin/* ~/.local/bin all
+config/* ~/.config all
+home/.claude/* ~/.claude all
+lib/* ~/.local/share/dotfiles/lib all
+local/bin/* ~/.local/bin all

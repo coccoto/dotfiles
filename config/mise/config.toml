@@ -1,0 +1,11 @@
+[env]
+EDITOR = "nvim"
+_.path = ["~/.local/bin"]
+
+[tools]
+node = "lts"
+"npm:intelephense" = "latest"
+
+lazygit = "latest"
+neovim = "latest"
+yazi = { version = "latest", postinstall = { run = "ya pkg install", when = "always" } }

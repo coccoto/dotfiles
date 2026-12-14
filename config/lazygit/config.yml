@@ -1,0 +1,13 @@
+gui:
+  language: ja
+
+git:
+  localBranchSortOrder: alphabetical
+  remoteBranchSortOrder: alphabetical
+  diffContextSize: 10000
+  diffRenderers:
+    - colorArg: always
+      command: delta --paging=never
+
+os:
+  editPreset: nvim-remote
