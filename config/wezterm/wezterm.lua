@@ -3,6 +3,7 @@ local config = wezterm.config_builder()
 
 -- --- General ---
 config.window_close_confirmation = 'NeverPrompt'
+config.audible_bell = 'Disabled'
 
 -- --- Appearance ---
 config.color_scheme = 'tokyonight_moon'
