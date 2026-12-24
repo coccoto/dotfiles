@@ -7,6 +7,7 @@ config.audible_bell = 'Disabled'
 
 -- --- Appearance ---
 config.color_scheme = 'tokyonight_moon'
+config.harfbuzz_features = { 'calt=0', 'clig=0', 'liga=0' }
 
 -- --- Key bindings ---
 config.keys = {{ key = 'Enter', mods = 'SHIFT', action = wezterm.action.SendString('\n') }}
