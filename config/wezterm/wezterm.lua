@@ -7,8 +7,7 @@ config.audible_bell = 'Disabled'
 
 -- --- Appearance ---
 config.color_scheme = 'tokyonight_moon'
-config.window_background_opacity = 0.9
-config.macos_window_background_blur = 20
+config.window_background_opacity = 0.95
 config.harfbuzz_features = { 'calt=0', 'clig=0', 'liga=0' }
 
 -- --- Key bindings ---
